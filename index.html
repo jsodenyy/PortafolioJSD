@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Desarrollador Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">DevPortfolio</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line">Hola, soy</span>
+                    <span class="line highlight">Desarrollador Full Stack</span>
+                </h1>
+                <p class="hero-description">
+                    Creando experiencias web innovadoras con tecnologías modernas.
+                    Especializado en desarrollo frontend y backend, bases de datos y sistemas completos.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <div class="code-content">
+                        <span class="code-line"><span class="keyword">const</span> developer = {</span>
+                        <span class="code-line">  <span class="property">name</span>: <span class="string">'Tu Nombre'</span>,</span>
+                        <span class="code-line">  <span class="property">skills</span>: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>],</span>
+                        <span class="code-line">  <span class="property">passion</span>: <span class="string">'Code'</span></span>
+                        <span class="code-line">};</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> Mis Proyectos
+            </h2>
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card" data-project="web">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Páginas Web Modernas</h3>
+                        <p class="project-description">
+                            Desarrollo de sitios web responsive con diseño moderno, 
+                            optimizados para SEO y con alto rendimiento.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="project-card" data-project="login">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1633265486064-086b219458ec?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sistema de Login & Registro</h3>
+                        <p class="project-description">
+                            Sistemas de autenticación seguros con encriptación, 
+                            validación de datos y gestión de sesiones.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Sessions</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="project-card" data-project="inventory">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sistema de Inventarios</h3>
+                        <p class="project-description">
+                            Gestión completa de inventarios con CRUD, reportes, 
+                            búsqueda avanzada y control de stock en tiempo real.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">CRUD</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">AJAX</span>
+                            <span class="tag">Reports</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="project-card" data-project="database">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Diseño de Bases de Datos</h3>
+                        <p class="project-description">
+                            Arquitectura y modelado de bases de datos relacionales, 
+                            optimización de queries y normalización.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">MySQL</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Modeling</span>
+                            <span class="tag">Optimization</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 5 -->
+                <div class="project-card" data-project="fullstack">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sistemas Completos</h3>
+                        <p class="project-description">
+                            Aplicaciones web full-stack con arquitectura escalable, 
+                            APIs RESTful y panel administrativo.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Full Stack</span>
+                            <span class="tag">API REST</span>
+                            <span class="tag">MVC</span>
+                            <span class="tag">Admin Panel</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 6 -->
+                <div class="project-card" data-project="dashboard">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80');">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Dashboards Interactivos</h3>
+                        <p class="project-description">
+                            Paneles de control con gráficos dinámicos, 
+                            visualización de datos y métricas en tiempo real.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Charts.js</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Real-time</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                        <a href="#" class="project-link">Ver más detalles →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal para detalles del proyecto -->
+            <div class="project-modal" id="projectModal">
+                <div class="modal-content">
+                    <span class="modal-close">&times;</span>
+                    <div class="modal-body">
+                        <div class="modal-gallery">
+                            <img src="" alt="Project screenshot" class="modal-main-image">
+                            <div class="modal-thumbnails"></div>
+                        </div>
+                        <div class="modal-info">
+                            <h2 class="modal-title"></h2>
+                            <p class="modal-description"></p>
+                            <div class="modal-features">
+                                <h3>Características principales:</h3>
+                                <ul class="features-list"></ul>
+                            </div>
+                            <div class="modal-tech">
+                                <h3>Tecnologías utilizadas:</h3>
+                                <div class="tech-stack"></div>
+                            </div>
+                            <div class="modal-actions">
+                                <a href="#" class="btn btn-primary" target="_blank">Ver Demo</a>
+                                <a href="#" class="btn btn-secondary" target="_blank">Ver Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span> Habilidades Técnicas
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5 & CSS3</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Responsive Design</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">PHP</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">API Development</span>
+                                <span class="skill-percent">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Bases de Datos</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percent">93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 93%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">PostgreSQL</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Database Design</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Herramientas</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">VS Code</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Docker</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span> Contacto
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>¿Tienes un proyecto en mente?</h3>
+                    <p>Estoy disponible para trabajar en nuevos proyectos. Si tienes una idea o necesitas ayuda con desarrollo web, ¡hablemos!</p>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 DevPortfolio. Diseñado y desarrollado con 💙</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">GitHub</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
